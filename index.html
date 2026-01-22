@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body>
+    <div class="container">
+        <h2>House Price Prediction System</h2>
+
+        <form method="POST">
+            <input type="number" name="OverallQual" placeholder="Overall Quality (1–10)" required>
+            <input type="number" name="GrLivArea" placeholder="Living Area (sq ft)" required>
+            <input type="number" name="TotalBsmtSF" placeholder="Basement Area" required>
+            <input type="number" name="GarageCars" placeholder="Garage Cars" required>
+            <input type="number" name="FullBath" placeholder="Full Bathrooms" required>
+            <input type="number" name="YearBuilt" placeholder="Year Built" required>
+
+            <button type="submit">Predict Price</button>
+        </form>
+
+        {% if prediction %}
+            <h3>Predicted House Price: ${{ prediction }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>
